@@ -1,0 +1,28 @@
+# --- 비밀 정보 ---
+.env
+
+# --- 모델 가중치 ---
+*.pt
+*.pth
+*.safetensors
+
+# --- 실행 결과 (스크립트 기본 출력 위치) ---
+/output/
+yolo_dataset/
+
+# --- 이미지: 대표 예시만 허용 ---
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.avif
+!grape_disease_generate/sample/*.jpg
+!grape_disease_generate/processed_data/composited/colomerus_vitis_sample2_bbox/DJI_20250816134124_0052_2_1_aug01_n6.jpg
+!grape_disease_generate/processed_data/composited/gray_mold_sample7/DJI_20250816134124_0052_2_3_aug01_n4.jpg
+
+# --- Python / 기타 ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.log
+.DS_Store

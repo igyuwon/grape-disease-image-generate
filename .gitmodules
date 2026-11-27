@@ -1,0 +1,3 @@
+[submodule "autolabeling/utils/sam3"]
+	path = autolabeling/utils/sam3
+	url = https://github.com/facebookresearch/sam3.git
